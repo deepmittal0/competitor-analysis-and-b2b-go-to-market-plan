@@ -1,5 +1,7 @@
 # Competitor Analysis and B2B Go-To-Market Plan
 
+![Which market is worth a closer look? Multiply reachable accounts by profit per account to compare market segments. segment: Industrial   ·   potential profit: 7200](assets/project-illustration.jpg)
+
 **Portfolio project #32**  
 **Target roles:** Sales  
 **Suggested stack:** Excel, PowerPoint
